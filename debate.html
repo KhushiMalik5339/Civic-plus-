@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="CivicPulse Debate Zone — Weekly debate topics, live polls, and student discussions on India's most contested political questions." />
+    <title>Debate Zone | CivicPulse</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        .past-topics {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .past-topic-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 18px 24px;
+            background: var(--white);
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            transition: var(--transition);
+        }
+
+        .past-topic-item:hover {
+            border-color: rgba(255, 153, 51, 0.3);
+            transform: translateX(4px);
+        }
+
+        .pt-num {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--saffron);
+            opacity: 0.5;
+            min-width: 36px;
+        }
+
+        .pt-text {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        .pt-date {
+            font-size: 0.78rem;
+            color: var(--text-light);
+            margin-top: 2px;
+        }
+
+        .polls-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 28px;
+        }
+
+        .debate-rules {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 32px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid var(--border);
+        }
+
+        .rule-item {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+            margin-bottom: 16px;
+        }
+
+        .rule-num {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: var(--saffron);
+            color: var(--white);
+            font-weight: 700;
+            font-size: 0.85rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🗳</div>
+                <div class="logo-text"><span class="logo-name">CivicPulse</span><span class="logo-sub">Student Political
+                        Blog</span></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="governance.html">Governance</a></li>
+                <li><a href="student-voice.html">Student Voice</a></li>
+                <li><a href="constitution.html">Constitution</a></li>
+                <li><a href="debate.html">Debate Zone</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="btn btn-primary btn-sm">Contact</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+        <div class="mobile-nav">
+            <a href="index.html">🏠 Home</a><a href="blog.html">📰 Blog</a><a href="governance.html">🏛 Governance</a>
+            <a href="student-voice.html">🎓 Student Voice</a><a href="constitution.html">⚖️ Constitution</a>
+            <a href="debate.html">💬 Debate Zone</a><a href="about.html">ℹ️ About</a><a href="contact.html">✉️
+                Contact</a>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <div class="page-hero-badge"><span class="tag tag-debate">💬 Debate Zone</span></div>
+        <h1>The <span style="color:var(--saffron)">Debate Zone</span></h1>
+        <p>Democracy thrives on disagreement. Cast your vote, share your take, and engage with this week's big questions
+            in Indian politics.</p>
+    </section>
+
+    <div class="breadcrumb">
+        <div class="breadcrumb-inner"><a href="index.html">Home</a><span class="sep">›</span><span>Debate Zone</span>
+        </div>
+    </div>
+
+    <!-- THIS WEEK'S DEBATE -->
+    <section class="section section--white">
+        <div class="container">
+            <div class="debate-topic-card">
+                <div class="dtc-label">📅 This Week's Debate — Feb 24 – Mar 2, 2026</div>
+                <h2 class="dtc-title">Should India adopt a Presidential form of government?</h2>
+                <p class="dtc-desc">India's parliamentary democracy has produced stable governments but also political
+                    instability, coalition compulsions, and anti-defection dilemmas. Some argue a Presidential system
+                    would ensure stronger executive accountability and policy continuity. Others say it risks
+                    authoritarian concentration of power. What do you think?</p>
+            </div>
+
+            <!-- LIVE POLL -->
+            <h3 style="font-size:1.3rem; color:var(--navy); margin-bottom:20px;">🗳 Cast Your Vote — Live Poll</h3>
+            <div class="poll-box" style="max-width: 620px; margin-bottom: 48px;">
+                <div class="poll-question">Should India switch from a Parliamentary to a Presidential System?</div>
+
+                <div class="poll-option" data-votes="312">
+                    <div class="poll-option-label">
+                        <span>✅ Yes — A Presidential system will bring stronger, decisive leadership</span>
+                        <span class="poll-pct">0%</span>
+                    </div>
+                    <div class="poll-bar-bg">
+                        <div class="poll-bar"></div>
+                    </div>
+                    <button class="poll-vote-btn">👆 Vote for this option</button>
+                </div>
+
+                <div class="poll-option" data-votes="548">
+                    <div class="poll-option-label">
+                        <span>❌ No — Parliamentary democracy suits India's diversity and federal spirit</span>
+                        <span class="poll-pct">0%</span>
+                    </div>
+                    <div class="poll-bar-bg">
+                        <div class="poll-bar navy-bar"></div>
+                    </div>
+                    <button class="poll-vote-btn">👆 Vote for this option</button>
+                </div>
+
+                <div class="poll-option" data-votes="140">
+                    <div class="poll-option-label">
+                        <span>🤔 Unsure — Need more constitutional reform discussion first</span>
+                        <span class="poll-pct">0%</span>
+                    </div>
+                    <div class="poll-bar-bg">
+                        <div class="poll-bar green-bar"></div>
+                    </div>
+                    <button class="poll-vote-btn">👆 Vote for this option</button>
+                </div>
+
+                <div class="poll-total">1,000 votes cast</div>
+            </div>
+
+            <!-- SECOND POLL -->
+            <h3 style="font-size:1.3rem; color:var(--navy); margin-bottom:20px;">📊 Bonus Poll of the Week</h3>
+            <div class="poll-box" style="max-width:620px;">
+                <div class="poll-question">Should voting be made compulsory in India (like Australia)?</div>
+                <div class="poll-option" data-votes="764">
+                    <div class="poll-option-label"><span>✅ Yes — Higher turnout strengthens democracy</span><span
+                            class="poll-pct">0%</span></div>
+                    <div class="poll-bar-bg">
+                        <div class="poll-bar"></div>
+                    </div>
+                    <button class="poll-vote-btn">👆 Vote for this option</button>
+                </div>
+                <div class="poll-option" data-votes="436">
+                    <div class="poll-option-label"><span>❌ No — Voting must be voluntary to be meaningful</span><span
+                            class="poll-pct">0%</span></div>
+                    <div class="poll-bar-bg">
+                        <div class="poll-bar navy-bar"></div>
+                    </div>
+                    <button class="poll-vote-btn">👆 Vote for this option</button>
+                </div>
+                <div class="poll-total">1,200 votes cast</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DISCUSSIONS -->
+    <section class="section">
+        <div class="container">
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:48px; align-items:start;">
+
+                <!-- Discussion Comments -->
+                <div>
+                    <h2 class="section-title" style="margin-bottom:24px;">💬 Student <span
+                            class="text-saffron">Discussions</span></h2>
+
+                    <div class="comment-card">
+                        <div class="comment-header">
+                            <div class="author-avatar av-saffron">AK</div>
+                            <div>
+                                <div class="comment-author-name">Arjun Kapoor <span class="comment-side side-for">· FOR
+                                        Presidential</span></div>
+                                <div class="comment-date">Feb 25, 2026 · IIT Delhi</div>
+                            </div>
+                        </div>
+                        <p class="comment-text">The constant coalition politics and vote-on-account paralysis during
+                            election years shows that we need a fixed executive term. A directly elected President would
+                            be truly accountable to the people, not to coalition partners.</p>
+                    </div>
+
+                    <div class="comment-card">
+                        <div class="comment-header">
+                            <div class="author-avatar av-navy">RM</div>
+                            <div>
+                                <div class="comment-author-name">Riya Mishra <span class="comment-side side-against">·
+                                        AGAINST Presidential</span></div>
+                                <div class="comment-date">Feb 25, 2026 · NLSIU</div>
+                            </div>
+                        </div>
+                        <p class="comment-text">India's diversity requires a system where multiple voices get
+                            represented. A Presidential system concentrates too much power. Look at the US — executive
+                            gridlock is worse than our coalition compulsions. Parliament at least forces negotiation.
+                        </p>
+                    </div>
+
+                    <div class="comment-card">
+                        <div class="comment-header">
+                            <div class="author-avatar av-green">SP</div>
+                            <div>
+                                <div class="comment-author-name">Sandeep Pillai <span class="comment-side side-for">·
+                                        FOR Presidential</span></div>
+                                <div class="comment-date">Feb 24, 2026 · Hyderabad University</div>
+                            </div>
+                        </div>
+                        <p class="comment-text">France's semi-presidential model might be the best fit — a directly
+                            elected President for foreign policy and security, with a PM accountable to Parliament for
+                            domestic legislation. No need for extreme either-or.</p>
+                    </div>
+
+                    <div class="comment-card">
+                        <div class="comment-header">
+                            <div class="author-avatar av-purple">NV</div>
+                            <div>
+                                <div class="comment-author-name">Neha Varma <span class="comment-side side-against">·
+                                        AGAINST Presidential</span></div>
+                                <div class="comment-date">Feb 24, 2026 · Delhi University</div>
+                            </div>
+                        </div>
+                        <p class="comment-text">The Constituent Assembly specifically rejected the Presidential model
+                            after considering it. Our framers, who studied American, British, and other systems,
+                            concluded Parliamentary democracy best suited post-colonial India. We should trust that
+                            analysis.</p>
+                    </div>
+
+                    <div style="margin-top:20px; text-align:center;">
+                        <a href="contact.html" class="btn btn-outline">Submit Your View &#x2192;</a>
+                    </div>
+                </div>
+
+                <!-- Past Debates + Rules -->
+                <div>
+                    <h2 class="section-title" style="margin-bottom:24px;">📜 Past <span
+                            class="text-saffron">Debates</span></h2>
+                    <div class="past-topics" style="margin-bottom: 40px;">
+                        <div class="past-topic-item">
+                            <div class="pt-num">01</div>
+                            <div>
+                                <div class="pt-text">Should voting age be lowered to 16?</div>
+                                <div class="pt-date">Feb 17 – 23, 2026</div>
+                            </div>
+                        </div>
+                        <div class="past-topic-item">
+                            <div class="pt-num">02</div>
+                            <div>
+                                <div class="pt-text">Is NOTA making Indian elections more democratic?</div>
+                                <div class="pt-date">Feb 10 – 16, 2026</div>
+                            </div>
+                        </div>
+                        <div class="past-topic-item">
+                            <div class="pt-num">03</div>
+                            <div>
+                                <div class="pt-text">Should India have a Uniform Civil Code?</div>
+                                <div class="pt-date">Feb 3 – 9, 2026</div>
+                            </div>
+                        </div>
+                        <div class="past-topic-item">
+                            <div class="pt-num">04</div>
+                            <div>
+                                <div class="pt-text">Are reservations still relevant in 2026?</div>
+                                <div class="pt-date">Jan 27 – Feb 2, 2026</div>
+                            </div>
+                        </div>
+                        <div class="past-topic-item">
+                            <div class="pt-num">05</div>
+                            <div>
+                                <div class="pt-text">Should India abolish the death penalty?</div>
+                                <div class="pt-date">Jan 20 – 26, 2026</div>
+                            </div>
+                        </div>
+                        <div class="past-topic-item">
+                            <div class="pt-num">06</div>
+                            <div>
+                                <div class="pt-text">Is simultaneous elections a good idea?</div>
+                                <div class="pt-date">Jan 13 – 19, 2026</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 style="font-size:1.1rem; color:var(--navy); margin-bottom:16px;">📋 Debate Guidelines</h3>
+                    <div class="debate-rules">
+                        <div class="rule-item">
+                            <div class="rule-num">1</div>
+                            <p style="font-size:0.9rem; color:var(--text-mid)">Focus on arguments and evidence, not
+                                personalities or identities.</p>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-num">2</div>
+                            <p style="font-size:0.9rem; color:var(--text-mid)">Cite sources when making factual claims.
+                                Opinions and facts should be clearly distinguished.</p>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-num">3</div>
+                            <p style="font-size:0.9rem; color:var(--text-mid)">Respect diverse viewpoints — the goal is
+                                understanding, not winning.</p>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-num">4</div>
+                            <p style="font-size:0.9rem; color:var(--text-mid)">No hate speech, communal rhetoric, or
+                                incitement of any kind.</p>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-num">5</div>
+                            <p style="font-size:0.9rem; color:var(--text-mid)">Stay on topic — off-topic submissions
+                                will be held for future debate weeks.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo">
+                    <div class="logo-icon">🗳</div>
+                    <div class="logo-text"><span class="logo-name" style="color:#fff">CivicPulse</span><span
+                            class="logo-sub">Student Political Blog</span></div>
+                </a>
+                <p class="footer-desc">A student-run platform for civic awareness and political literacy in India.</p>
+                <div class="social-links"><a href="#" class="social-link">𝕏</a><a href="#" class="social-link">📷</a><a
+                        href="#" class="social-link">in</a></div>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <div class="footer-links"><a href="index.html">Home</a><a href="blog.html">Blog</a><a
+                        href="governance.html">Governance</a><a href="student-voice.html">Student Voice</a></div>
+            </div>
+            <div class="footer-col">
+                <h4>Topics</h4>
+                <div class="footer-links"><a href="constitution.html">Constitution</a><a href="debate.html">Debate
+                        Zone</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+            </div>
+            <div class="footer-col">
+                <h4>Get Involved</h4>
+                <div class="footer-links"><a href="contact.html">Write For Us</a><a href="student-voice.html">Share
+                        Voice</a><a href="debate.html">Join Debate</a></div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 CivicPulse — Student Political Blog. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+    <!-- CivicPulse AI Chatbot Widget -->
+    <script src="chatbot.js" defer></script>
+</body>
+
+</html>

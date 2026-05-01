@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="CivicPulse Student Voice — Student opinions, campus discussions, and perspectives from across India's universities." />
+    <title>Student Voice | CivicPulse</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        .pinned-banner {
+            background: linear-gradient(90deg, var(--saffron), #e07a10);
+            color: var(--white);
+            padding: 10px 24px;
+            border-radius: var(--radius-sm);
+            font-size: 0.85rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 24px;
+            letter-spacing: 0.04em;
+        }
+
+        .editors-pick {
+            border: 2px solid var(--saffron) !important;
+            position: relative;
+        }
+
+        .editors-badge {
+            position: absolute;
+            top: -12px;
+            left: 20px;
+            background: var(--saffron);
+            color: var(--white);
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 3px 12px;
+            border-radius: 50px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .submit-cta {
+            background: linear-gradient(135deg, var(--navy) 0%, #2d1b69 100%);
+            border-radius: var(--radius-lg);
+            padding: 60px 40px;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .submit-cta h2 {
+            font-size: 2rem;
+            margin-bottom: 12px;
+        }
+
+        .submit-cta p {
+            color: rgba(255, 255, 255, 0.72);
+            margin-bottom: 28px;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .topics-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 40px;
+        }
+
+        .topics-list .tag {
+            font-size: 0.82rem;
+            padding: 6px 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🗳</div>
+                <div class="logo-text"><span class="logo-name">CivicPulse</span><span class="logo-sub">Student Political
+                        Blog</span></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="governance.html">Governance</a></li>
+                <li><a href="student-voice.html">Student Voice</a></li>
+                <li><a href="constitution.html">Constitution</a></li>
+                <li><a href="debate.html">Debate Zone</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="btn btn-primary btn-sm">Contact</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+        <div class="mobile-nav">
+            <a href="index.html">🏠 Home</a><a href="blog.html">📰 Blog</a><a href="governance.html">🏛 Governance</a>
+            <a href="student-voice.html">🎓 Student Voice</a><a href="constitution.html">⚖️ Constitution</a>
+            <a href="debate.html">💬 Debate Zone</a><a href="about.html">ℹ️ About</a><a href="contact.html">✉️
+                Contact</a>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <div class="page-hero-badge"><span class="tag tag-campus">🎓 Students</span></div>
+        <h1>Student <span style="color:var(--saffron)">Voice</span></h1>
+        <p>Real opinions from real students. Campus discussions, political perspectives, and civic reflections from
+            across India.</p>
+    </section>
+
+    <div class="breadcrumb">
+        <div class="breadcrumb-inner"><a href="index.html">Home</a><span class="sep">›</span><span>Student Voice</span>
+        </div>
+    </div>
+
+    <!-- TRENDING TOPICS -->
+    <section class="section" style="padding-bottom:0">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trending <span class="text-saffron">Topics</span></h2>
+            </div>
+            <div class="topics-list">
+                <span class="tag tag-politics">Climate Policy</span>
+                <span class="tag tag-rights">Freedom of Expression</span>
+                <span class="tag tag-campus">Reservation Debate</span>
+                <span class="tag tag-policy">Uniform Civil Code</span>
+                <span class="tag tag-debate">Electoral Bonds</span>
+                <span class="tag tag-politics">Unemployment Crisis</span>
+                <span class="tag tag-rights">Women's Safety</span>
+                <span class="tag tag-campus">Mental Health Policy</span>
+                <span class="tag tag-policy">LGBTQ+ Rights</span>
+                <span class="tag tag-debate">Judicial Independence</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- STUDENT VOICES GRID -->
+    <section class="section section--white">
+        <div class="container">
+            <div
+                style="display:flex; justify-content:space-between; align-items:center; margin-bottom:40px; flex-wrap:wrap; gap:16px;">
+                <div>
+                    <h2 class="section-title">Student <span class="text-saffron">Perspectives</span></h2>
+                    <p class="section-subtitle">Unfiltered, unedited (lightly edited for clarity) opinions from India's
+                        student community.</p>
+                </div>
+                <div class="pinned-banner">📌 Editor's Picks Highlighted</div>
+            </div>
+
+            <div class="cards-grid">
+
+                <!-- Editor's Pick Card -->
+                <div class="article-card editors-pick" style="position:relative">
+                    <div class="editors-badge">⭐ Editor's Pick</div>
+                    <div class="card-image bg-saffron">🔥</div>
+                    <div class="card-body">
+                        <div class="card-meta"><span class="tag tag-campus">Campus Debate</span><span
+                                class="card-date">Feb 23, 2026</span></div>
+                        <h3 class="card-title">Why I Believe Campus Apathy Is the Real Crisis</h3>
+                        <p class="card-excerpt">When only 40% of students in my university voted in the last student
+                            union election, I knew we had a deeper problem than just political differences. We have
+                            become comfortable scrolling through outrage online without showing up when it counts.
+                            Democracy requires participation, not just opinions. Here's why I believe student apathy is
+                            the single biggest threat to India's future civic health...</p>
+                        <div class="card-footer">
+                            <div class="card-author">
+                                <div class="author-avatar av-saffron">KR</div>
+                                <div>
+                                    <div class="author-name">Kavya Reddy</div>
+                                    <div class="author-college">Hyderabad University</div>
+                                </div>
+                            </div>
+                            <button class="read-more-btn">Read More &#x2192;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-card">
+                    <div class="card-image bg-navy">✊</div>
+                    <div class="card-body">
+                        <div class="card-meta"><span class="tag tag-rights">Human Rights</span><span
+                                class="card-date">Feb 18, 2026</span></div>
+                        <h3 class="card-title">The Reservation System Needs Reform, Not Removal</h3>
+                        <p class="card-excerpt">As an OBC student at a central university, I've experienced both the
+                            benefits and the social stigma of reservations. The conversation must evolve: we need
+                            data-driven review of the creamy layer, sub-categorisation within SC/ST groups, and economic
+                            criteria to complement caste-based criteria. The goal was and remains social equity — the
+                            mechanism must be constantly re-evaluated to ensure it still achieves that goal...</p>
+                        <div class="card-footer">
+                            <div class="card-author">
+                                <div class="author-avatar av-navy">MK</div>
+                                <div>
+                                    <div class="author-name">Mohan Kumar</div>
+                                    <div class="author-college">Madras University</div>
+                                </div>
+                            </div>
+                            <button class="read-more-btn">Read More &#x2192;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-card">
+                    <div class="card-image bg-green">🌱</div>
+                    <div class="card-body">
+                        <div class="card-meta"><span class="tag tag-policy">Environment</span><span
+                                class="card-date">Feb 12, 2026</span></div>
+                        <h3 class="card-title">India's Climate Commitments vs. Its Coal Reality</h3>
+                        <p class="card-excerpt">At COP29, India pledged net-zero by 2070. But we continue to open new
+                            coal mines and our per-capita energy consumption is still a fraction of developed nations.
+                            As an environmental science student, I believe the hypocrisy is not India's alone — it's
+                            global. But we need to hold our own government accountable for the commitments it makes and
+                            ensure that renewable transition doesn't leave coal-dependent communities behind...</p>
+                        <div class="card-footer">
+                            <div class="card-author">
+                                <div class="author-avatar av-green">IT</div>
+                                <div>
+                                    <div class="author-name">Ishaan Tripathi</div>
+                                    <div class="author-college">IIT Kharagpur</div>
+                                </div>
+                            </div>
+                            <button class="read-more-btn">Read More &#x2192;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Editor's Pick 2 -->
+                <div class="article-card editors-pick" style="position:relative">
+                    <div class="editors-badge">⭐ Editor's Pick</div>
+                    <div class="card-image bg-purple">⚖️</div>
+                    <div class="card-body">
+                        <div class="card-meta"><span class="tag tag-rights">Rights</span><span class="card-date">Feb 8,
+                                2026</span></div>
+                        <h3 class="card-title">The Uniform Civil Code — Who Really Benefits?</h3>
+                        <p class="card-excerpt">The UCC debate too often becomes a proxy battle for Hindu-Muslim
+                            politics instead of a genuine discussion about gender justice. As a law student, I want to
+                            examine this dispassionately: Goa already has a UCC and it has its own inequities. Any code
+                            must genuinely address triple talaq, Christian inheritance law gaps, and Hindu Joint Family
+                            provisions uniformly to be truly progressive, not just politically convenient...</p>
+                        <div class="card-footer">
+                            <div class="card-author">
+                                <div class="author-avatar av-purple">NA</div>
+                                <div>
+                                    <div class="author-name">Nidhi Agarwal</div>
+                                    <div class="author-college">NLU Jodhpur</div>
+                                </div>
+                            </div>
+                            <button class="read-more-btn">Read More &#x2192;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-card">
+                    <div class="card-image bg-pink">💑</div>
+                    <div class="card-body">
+                        <div class="card-meta"><span class="tag tag-campus">Social Issues</span><span
+                                class="card-date">Jan 30, 2026</span></div>
+                        <h3 class="card-title">My College Had Zero Mental Health Counsellors</h3>
+                        <p class="card-excerpt">India has 1 psychiatrist per 200,000 people. My engineering college of
+                            4,000 students had no counsellor for the first three years I attended. After a classmate
+                            attempted suicide, we students drafted a petition and presented it to the dean citing UGC
+                            norms. Six months later, we finally have two counsellors. This is our story — and why
+                            student activism on campus mental health is political activism...</p>
+                        <div class="card-footer">
+                            <div class="card-author">
+                                <div class="author-avatar av-pink">SB</div>
+                                <div>
+                                    <div class="author-name">Snehal Bhide</div>
+                                    <div class="author-college">VJTI Mumbai</div>
+                                </div>
+                            </div>
+                            <button class="read-more-btn">Read More &#x2192;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-card">
+                    <div class="card-image bg-teal">🏙️</div>
+                    <div class="card-body">
+                        <div class="card-meta"><span class="tag tag-policy">Urban Policy</span><span
+                                class="card-date">Jan 24, 2026</span></div>
+                        <h3 class="card-title">Smart Cities Mission — Who Is It Actually Smart For?</h3>
+                        <p class="card-excerpt">As an architecture student interning in Pune, I see Smart Cities
+                            projects that install surveillance cameras and app-based parking but do nothing for the 30%
+                            of residents living in slums with no piped water. Smartness should not mean tech-gloss over
+                            urban inequality. I argue for a people-centred definition of smart cities that measures
+                            success by outcomes for the most vulnerable, not by the number of sensors deployed...</p>
+                        <div class="card-footer">
+                            <div class="card-author">
+                                <div class="author-avatar av-navy">PJ</div>
+                                <div>
+                                    <div class="author-name">Parth Joshi</div>
+                                    <div class="author-college">CEPT Ahmedabad</div>
+                                </div>
+                            </div>
+                            <button class="read-more-btn">Read More &#x2192;</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SUBMIT CTA -->
+    <section class="section">
+        <div class="container">
+            <div class="submit-cta">
+                <div style="font-size:3rem;margin-bottom:16px;">🎤</div>
+                <h2>Share Your Voice</h2>
+                <p>Are you a student with strong opinions on politics, governance, or social issues? We publish student
+                    submissions from colleges across India. All voices are welcome — progressive, conservative, and
+                    everything in between.</p>
+                <a href="contact.html" class="btn btn-primary">Submit Your Article &#x2192;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo">
+                    <div class="logo-icon">🗳</div>
+                    <div class="logo-text"><span class="logo-name" style="color:#fff">CivicPulse</span><span
+                            class="logo-sub">Student Political Blog</span></div>
+                </a>
+                <p class="footer-desc">A student-run platform for civic awareness and political literacy in India.</p>
+                <div class="social-links"><a href="#" class="social-link">𝕏</a><a href="#" class="social-link">📷</a><a
+                        href="#" class="social-link">in</a></div>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <div class="footer-links"><a href="index.html">Home</a><a href="blog.html">Blog</a><a
+                        href="governance.html">Governance</a><a href="student-voice.html">Student Voice</a></div>
+            </div>
+            <div class="footer-col">
+                <h4>Topics</h4>
+                <div class="footer-links"><a href="constitution.html">Constitution</a><a href="debate.html">Debate
+                        Zone</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+            </div>
+            <div class="footer-col">
+                <h4>Get Involved</h4>
+                <div class="footer-links"><a href="contact.html">Write For Us</a><a href="student-voice.html">Share
+                        Voice</a><a href="debate.html">Join Debate</a></div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 CivicPulse — Student Political Blog. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+    <!-- CivicPulse AI Chatbot Widget -->
+    <script src="chatbot.js" defer></script>
+</body>
+
+</html>

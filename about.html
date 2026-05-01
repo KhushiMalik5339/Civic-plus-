@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="About CivicPulse — A student initiative for civic awareness, constitutional literacy, and political engagement in India." />
+    <title>About Us | CivicPulse</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        .mission-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 24px;
+        }
+
+        .value-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 28px 24px;
+            box-shadow: var(--card-shadow);
+            border-bottom: 3px solid var(--saffron);
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .value-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--card-shadow-hover);
+        }
+
+        .value-icon {
+            font-size: 2.2rem;
+            margin-bottom: 12px;
+        }
+
+        .value-title {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        .value-desc {
+            font-size: 0.88rem;
+            color: var(--text-mid);
+            line-height: 1.6;
+        }
+
+        .story-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .story-image-mock {
+            background: linear-gradient(135deg, var(--navy), #2d1b69);
+            border-radius: var(--radius-lg);
+            height: 360px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 20px;
+            color: var(--white);
+        }
+
+        .story-image-mock .big-icon {
+            font-size: 4rem;
+        }
+
+        .story-image-mock p {
+            font-size: 1rem;
+            opacity: 0.7;
+            text-align: center;
+            padding: 0 24px;
+        }
+
+        @media (max-width: 768px) {
+            .story-section {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🗳</div>
+                <div class="logo-text"><span class="logo-name">CivicPulse</span><span class="logo-sub">Student Political
+                        Blog</span></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="governance.html">Governance</a></li>
+                <li><a href="student-voice.html">Student Voice</a></li>
+                <li><a href="constitution.html">Constitution</a></li>
+                <li><a href="debate.html">Debate Zone</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="btn btn-primary btn-sm">Contact</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+        <div class="mobile-nav">
+            <a href="index.html">🏠 Home</a><a href="blog.html">📰 Blog</a><a href="governance.html">🏛 Governance</a>
+            <a href="student-voice.html">🎓 Student Voice</a><a href="constitution.html">⚖️ Constitution</a>
+            <a href="debate.html">💬 Debate Zone</a><a href="about.html">ℹ️ About</a><a href="contact.html">✉️
+                Contact</a>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <div class="page-hero-badge"><span class="tag tag-campus">ℹ️ About</span></div>
+        <h1>About <span style="color:var(--saffron)">CivicPulse</span></h1>
+        <p>We are students who believe an informed citizen is the strongest foundation of any democracy.</p>
+    </section>
+
+    <div class="breadcrumb">
+        <div class="breadcrumb-inner"><a href="index.html">Home</a><span class="sep">›</span><span>About</span></div>
+    </div>
+
+    <!-- MISSION -->
+    <section class="section section--white">
+        <div class="container">
+            <div class="story-section">
+                <div>
+                    <span class="tag tag-politics" style="margin-bottom:16px; display:inline-block;">🌟 Our
+                        Mission</span>
+                    <h2 class="section-title">Democracy Needs <span class="text-saffron">Informed Citizens</span></h2>
+                    <p style="font-size:1rem; color:var(--text-mid); line-height:1.8; margin-bottom:20px;">CivicPulse
+                        was born in a college library in 2023 when three political science students realised that their
+                        peers — some of India's brightest — knew more about the latest web series than the Constitution
+                        they were protected by.</p>
+                    <p style="font-size:1rem; color:var(--text-mid); line-height:1.8; margin-bottom:20px;">We started as
+                        a 4-page newsletter on WhatsApp. Today, CivicPulse reaches over 5,200 students monthly across 32
+                        campuses — from Delhi to Kanyakumari — through this blog, weekly debate topics, and
+                        constitutional awareness resources.</p>
+                    <p style="font-size:1rem; color:var(--text-mid); line-height:1.8;">Our mission: make civic education
+                        as engaging and accessible as social media. Every student should understand their rights, know
+                        their government, and feel empowered to participate in the world's largest democracy.</p>
+                </div>
+                <div class="story-image-mock">
+                    <div class="big-icon">🗳</div>
+                    <p>"An educated citizen who understands their rights is the most powerful force in a democracy."</p>
+                    <span style="color:var(--saffron); font-size:0.85rem; font-weight:700;">— CivicPulse Founding
+                        Principle</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VALUES -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header centered">
+                <h2 class="section-title">Our <span class="text-saffron">Values</span></h2>
+                <p class="section-subtitle">The principles that guide every article, debate, and discussion we publish.
+                </p>
+            </div>
+            <div class="mission-grid">
+                <div class="value-card">
+                    <div class="value-icon">⚖️</div>
+                    <div class="value-title">Ideological Neutrality</div>
+                    <div class="value-desc">We publish conservative, liberal, progressive, and centrist perspectives —
+                        labelled transparently. We take no editorial stance on political parties.</div>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">📚</div>
+                    <div class="value-title">Evidence-Based Writing</div>
+                    <div class="value-desc">Every factual claim must cite a verifiable source. Opinion is welcome;
+                        misinformation is not. Our readers deserve accuracy.</div>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🎓</div>
+                    <div class="value-title">Student-First Platform</div>
+                    <div class="value-desc">CivicPulse is run by students, for students. No corporate funding. No
+                        political sponsorship. Just passionate young citizens.</div>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <div class="value-title">Inclusive Voices</div>
+                    <div class="value-desc">We actively seek perspectives from underrepresented communities, smaller
+                        colleges, and non-metro campuses. India's diversity is our strength.</div>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🌱</div>
+                    <div class="value-title">Civic Action</div>
+                    <div class="value-desc">We don't just write — we organise voter registration drives, RTI workshops,
+                        and Constitution awareness events on campuses.</div>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🔒</div>
+                    <div class="value-title">Editorial Independence</div>
+                    <div class="value-desc">No article is published or withdrawn based on political pressure. Our
+                        editorial board operates with full independence from any external influence.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="section section--white">
+        <div class="container">
+            <div class="section-header centered">
+                <h2 class="section-title">Meet the <span class="text-saffron">Team</span></h2>
+                <p class="section-subtitle">The founding students behind CivicPulse — and the growing editorial board of
+                    12 contributors.</p>
+            </div>
+            <div class="cards-grid" style="max-width:900px; margin:0 auto;">
+
+                <div class="team-card">
+                    <div class="team-avatar" style="background: var(--saffron);">PS</div>
+                    <div class="team-name">Priya Sharma</div>
+                    <div class="team-role">Founder & Editor-in-Chief</div>
+                    <div class="team-college">📍 Delhi University — Political Science, 4th Year</div>
+                    <div class="team-bio">A constitutional law enthusiast who reads Supreme Court judgements for fun and
+                        runs voter registration drives in Delhi slums every election season.</div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-avatar" style="background: var(--navy);">RN</div>
+                    <div class="team-name">Rahul Nair</div>
+                    <div class="team-role">Co-Founder & Policy Lead</div>
+                    <div class="team-college">📍 IIT Bombay — Economics & Policy, 3rd Year</div>
+                    <div class="team-bio">Analyses government budgets and policy documents with the same intensity
+                        others reserve for cricket scorecards. Interned with a Rajya Sabha MP in 2024.</div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-avatar" style="background: var(--green);">AM</div>
+                    <div class="team-name">Ananya Mehta</div>
+                    <div class="team-role">Co-Founder & Debate Curator</div>
+                    <div class="team-college">📍 JNU — International Relations, 2nd Year</div>
+                    <div class="team-bio">State-level debate champion. Believes every political question has at least
+                        three valid answers and that the best way to learn is to have your own position challenged.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPACT NUMBERS -->
+    <section class="section section--navy">
+        <div class="container" style="text-align:center;">
+            <h2 class="section-title" style="color:var(--white); margin-bottom:48px;">Our <span
+                    style="color:var(--saffron)">Impact</span> Since 2023</h2>
+            <div class="stats-inner" style="max-width:800px; margin:0 auto;">
+                <div class="stat-item">
+                    <div class="stat-num">120+</div>
+                    <div class="stat-label" style="color:rgba(255,255,255,0.6)">Articles Published</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">48</div>
+                    <div class="stat-label" style="color:rgba(255,255,255,0.6)">Student Writers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">32</div>
+                    <div class="stat-label" style="color:rgba(255,255,255,0.6)">Colleges Reached</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">8</div>
+                    <div class="stat-label" style="color:rgba(255,255,255,0.6)">RTI Workshops Held</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">3,200+</div>
+                    <div class="stat-label" style="color:rgba(255,255,255,0.6)">Voters Registered</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOIN CTA -->
+    <section class="section">
+        <div class="container" style="text-align:center; max-width:600px;">
+            <div style="font-size:3rem; margin-bottom:16px;">🤝</div>
+            <h2 class="section-title">Join the <span class="text-saffron">Movement</span></h2>
+            <p style="font-size:1rem; color:var(--text-mid); margin-bottom:28px; line-height:1.7;">Whether you want to
+                write, edit, design, or organise events — there's a place for you at CivicPulse. All campuses, all
+                political views, all backgrounds welcome.</p>
+            <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
+                <a href="contact.html" class="btn btn-primary">Join Our Team &#x2192;</a>
+                <a href="student-voice.html" class="btn btn-outline">Submit Your Voice</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo">
+                    <div class="logo-icon">🗳</div>
+                    <div class="logo-text"><span class="logo-name" style="color:#fff">CivicPulse</span><span
+                            class="logo-sub">Student Political Blog</span></div>
+                </a>
+                <p class="footer-desc">A student-run platform for civic awareness and political literacy in India.</p>
+                <div class="social-links"><a href="#" class="social-link">𝕏</a><a href="#" class="social-link">📷</a><a
+                        href="#" class="social-link">in</a></div>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <div class="footer-links"><a href="index.html">Home</a><a href="blog.html">Blog</a><a
+                        href="governance.html">Governance</a><a href="student-voice.html">Student Voice</a></div>
+            </div>
+            <div class="footer-col">
+                <h4>Topics</h4>
+                <div class="footer-links"><a href="constitution.html">Constitution</a><a href="debate.html">Debate
+                        Zone</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+            </div>
+            <div class="footer-col">
+                <h4>Get Involved</h4>
+                <div class="footer-links"><a href="contact.html">Write For Us</a><a href="student-voice.html">Share
+                        Voice</a><a href="debate.html">Join Debate</a></div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 CivicPulse — Student Political Blog. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+    <!-- CivicPulse AI Chatbot Widget -->
+    <script src="chatbot.js" defer></script>
+</body>
+
+</html>
